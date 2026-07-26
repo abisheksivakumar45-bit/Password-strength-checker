@@ -2,9 +2,9 @@
 
 A modern and responsive *Password Strength Checker* built using *HTML, CSS, and JavaScript*. It analyzes passwords in real time and helps users create stronger passwords by checking important security requirements.
 
- 🌐 Live Demo
+## 🌐 Live Demo
 
-https://abisheksivakumar45-bit.github.io/Password-strength-checker/
+[Live Demo](https://abisheksivakumar45-bit.github.io/Password-strength-checker/)
 
 ---
 
